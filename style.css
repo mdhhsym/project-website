@@ -1,0 +1,854 @@
+/* ========================= GLOBAL STYLES ========================= */
+html {
+    scroll-behavior: smooth;
+}
+section {
+    scroll-margin-top: 120px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f8f2;
+    color: #263b2b;
+}
+.tagline {
+    color: #64834f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+/* ========================= HEADER & NAVIGATION ========================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background-color: white;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+nav a {
+    text-decoration: none;
+    color: #263b2b;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #7A9B63;
+}
+/* ========================= HOME / HERO ========================= */
+.hero { min-height: 500px; display: flex; justify-content: space-between; align-items: center; gap: 50px; padding: 70px 10%; background: linear-gradient( 120deg, #dcebd5, #f7f8f2 ); }
+.hero-content { flex: 1; max-width: 600px; }
+.hero h1 {
+    font-size: 52px;
+    margin: 20px 0;
+    color: #244A32;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    color: #7A9B63;
+}
+.hero p { line-height: 1.7; }
+.hero-decoration { flex: 1; display: flex; justify-content: center; align-items: center; }
+.circle {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #c4d9b8, #eaf2e4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(49, 91, 59, 0.12);
+}
+.circle span { font-size: 90px; }
+.circle p { font-weight: bold; margin-top: 10px; }
+
+/* ========================= BUTTONS ========================= */
+button {
+    margin-top: 25px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    background-color: #315b3b;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #7A9B63;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(49, 91, 59, 0.2);
+}
+
+/* ========================= ABOUT US ========================= */
+.about { padding: 70px 10%; text-align: center; }
+.about h2 {
+    font-size: 36px;
+    color: #244A32;
+    margin: 15px 0 20px;
+    font-weight: 800;
+}
+.about-intro { max-width: 750px; margin: 0 auto 40px; line-height: 1.8; color: #647064; }
+.about-details { display: flex; justify-content: center; gap: 25px; margin-top: 35px; }
+.about-card {
+    flex: 1;
+    max-width: 350px;
+    padding: 35px 30px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 10px 30px rgba(38, 59, 43, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(38, 59, 43, 0.12);
+}
+.about-card h3 { color: #315b3b; margin-bottom: 15px; }
+.about-card p { line-height: 1.7; color: #647064; }
+
+/* ========================= HOW IT WORKS ========================= */
+.how-it-works { padding: 80px 10%; text-align: center; background-color: #eaf2e4; }
+.how-it-works h2,
+.benefits h2,
+.products h2,
+.contact h2 {
+    font-size: 36px;
+    color: #244A32;
+    font-weight: 800;
+    margin: 15px 0 20px;
+}
+.process-intro { max-width: 650px; margin: 0 auto 40px; line-height: 1.7; color: #647064; }
+.process-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+.process-card {
+    flex: 1 1 220px;
+    max-width: 260px;
+    padding: 35px 25px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 10px 30px rgba(38, 59, 43, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(38, 59, 43, 0.12);
+}
+.process-card h3 { color: #315b3b; margin-bottom: 15px; }
+.process-card p { color: #647064; line-height: 1.7; }
+
+/* ========================= BENEFITS ========================= */
+.benefits { padding: 80px 10%; text-align: center; background-color: #f7f8f2; }
+.benefits h2 { font-size: 36px; margin: 15px 0; }
+.benefits-intro { max-width: 650px; margin: 0 auto 40px; line-height: 1.7; color: #647064; }
+.benefits-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+.benefit-card {
+    flex: 1 1 220px;
+    max-width: 260px;
+    padding: 35px 25px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 10px 30px rgba(38, 59, 43, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(38, 59, 43, 0.12);
+}
+.benefit-card h3 { color: #315b3b; margin-bottom: 15px; }
+.benefit-card p { color: #647064; line-height: 1.7; }
+
+/* ========================= PRODUCTS ========================= */
+.products { padding: 80px 10%; text-align: center; }
+.products h2 { font-size: 36px; margin: 15px 0; }
+.products > p { line-height: 1.7; }
+.product-card {
+    max-width: 350px;
+    margin: 40px auto 0;
+    padding: 30px;
+    background-color: white;
+    border-radius: 22px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 12px 35px rgba(38, 59, 43, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(38, 59, 43, 0.13);
+}
+.product-image {
+    height: 190px;
+    background: linear-gradient(145deg, #eaf2e4, #dcebd5);
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.product-image span {
+    font-size: 85px;
+    filter: drop-shadow(0 8px 8px rgba(38, 59, 43, 0.15));
+}
+.product-image span { font-size: 75px; }
+.product-card h3 { margin: 20px 0 10px; }
+.product-card p { font-size: 14px; line-height: 1.7; color: #647064; }
+.product-price {
+    color: #315b3b !important;
+    font-size: 24px !important;
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+/* ========================= SHOPPING CART ========================= */
+.cart-section { padding: 70px 10%; text-align: center; background-color: #eaf2e4; }
+.cart-section h2 { font-size: 32px; margin-bottom: 25px; }
+.cart-item {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 10px 30px rgba(38, 59, 43, 0.06);
+}
+.cart-item h3, .cart-item p { margin: 12px 0; }
+.checkout-link { display: inline-block; margin-top: 20px; padding: 14px 25px; background-color: #315b3b; color: white; text-decoration: none; border-radius: 6px; }
+.checkout-link:hover { background-color: #49784f; }
+
+/* ========================= CHECKOUT ========================= */
+.checkout-section { padding: 80px 10%; background-color: #eaf2e4; text-align: center; }
+.checkout-section h2 { font-size: 36px; margin-bottom: 15px; }
+.checkout-section p { margin-bottom: 30px; }
+#checkout-form {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+#checkout-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+#checkout-form input,
+#checkout-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8e3d2;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    background-color: white;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#checkout-form input:focus,
+#checkout-form textarea:focus {
+    border-color: #7A9B63;
+    box-shadow: 0 0 0 3px rgba(122, 155, 99, 0.15);
+}
+
+#checkout-form textarea {
+    height: 100px;
+}
+
+/* ========================= ORDER CONFIRMATION ========================= */
+.confirmation-section { padding: 60px 10%; text-align: center; background-color: #dcebd5; margin: 40px 10%; border-radius: 15px; }
+.confirmation-section h2 { color: #315b3b; font-size: 32px; margin-bottom: 20px; }
+.confirmation-section p { margin: 12px 0; font-size: 16px; }
+
+/* ========================= ORDER HISTORY ========================= */
+.history-section { padding: 70px 10%; text-align: center; background-color: #f7f8f2; }
+.history-section h2 { font-size: 32px; margin-bottom: 20px; }
+#order-list { max-width: 500px; margin: 30px auto; padding: 25px; background-color: white; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: left; white-space: pre-line; line-height: 1.8; }
+
+/* ========================= CONTACT US ========================= */
+.contact { padding: 80px 10%; text-align: center; background-color: #eaf2e4; }
+.contact h2 { font-size: 36px; margin: 15px 0; }
+.contact-intro { margin: 0 auto 40px; line-height: 1.7; color: #647064; }
+.contact-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+.contact-card { flex: 1 1 220px; max-width: 280px; padding: 30px 20px; background-color: white; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.08); }
+.contact-card h3 { color: #315b3b; margin-bottom: 15px; }
+.contact-card p { color: #647064; line-height: 1.7; }
+
+/* ========================= FOOTER ========================= */
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    background-color: #203b2a;
+    color: #eaf2e4;
+}
+
+footer p {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    opacity: 0.85;
+}
+
+  
+
+/* ========================= MOBILE RESPONSIVE DESIGN ========================= */
+@media (max-width: 768px) {
+  header { flex-direction: column; gap: 20px; padding: 20px 5%; }
+  nav { justify-content: center; gap: 15px; }
+  nav a { margin-left: 0; font-size: 14px; }
+  .hero { flex-direction: column; text-align: center; padding: 50px 7%; }
+  .hero h1 { font-size: 36px; }
+  .circle { width: 220px; height: 220px; }
+  .circle span { font-size: 65px; }
+  .about-details { flex-direction: column; align-items: center; }
+  .about-card { width: 100%; }
+  .process-container, .benefits-container, .contact-container { flex-direction: column; align-items: center; }
+  .process-card, .benefit-card, .contact-card { width: 100%; max-width: 100%; }
+  .confirmation-section { margin: 30px 5%; }
+  .checkout-section, .history-section, .contact, .benefits, .how-it-works, .cart-section { padding: 60px 7%; }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  header { flex-direction: column; gap: 20px; padding: 20px 5%; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+  nav a { margin-left: 0; font-size: 14px; }
+  .hero { flex-direction: column; text-align: center; padding: 50px 7%; }
+  .hero h1 { font-size: 36px; }
+  .circle { width: 220px; height: 220px; }
+  .circle span { font-size: 65px; }
+  .about-details { flex-direction: column; align-items: center; }
+  .about-card { width: 100%; }
+  .process-container, .benefits-container, .contact-container { flex-direction: column; align-items: center; }
+  .process-card, .benefit-card, .contact-card { width: 100%; max-width: 100%; }
+  .checkout-section, .history-section, .contact, .benefits, .how-it-works { padding: 60px 7%; }
+}
+.logo-image {
+    height: 110px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+.footer-logo {
+    height: 65px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+/* =========================
+   OWNER DASHBOARD
+========================= */
+
+.owner-dashboard {
+    padding: 70px 8%;
+    background-color: #eef4e9;
+    text-align: center;
+}
+
+.owner-dashboard h2 {
+    font-size: 36px;
+    color: #244A32;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.owner-dashboard > p {
+    color: #64834f;
+    margin-bottom: 35px;
+}
+
+/* ========================= GLOBAL STYLES ========================= */
+html {
+    scroll-behavior: smooth;
+}
+section {
+    scroll-margin-top: 120px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f8f2;
+    color: #263b2b;
+}
+.tagline {
+    color: #64834f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+/* ========================= HEADER & NAVIGATION ========================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background-color: white;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+nav a {
+    text-decoration: none;
+    color: #263b2b;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #7A9B63;
+}
+/* ========================= HOME / HERO ========================= */
+.hero { min-height: 500px; display: flex; justify-content: space-between; align-items: center; gap: 50px; padding: 70px 10%; background: linear-gradient( 120deg, #dcebd5, #f7f8f2 ); }
+.hero-content { flex: 1; max-width: 600px; }
+.hero h1 {
+    font-size: 52px;
+    margin: 20px 0;
+    color: #244A32;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    color: #7A9B63;
+}
+.hero p { line-height: 1.7; }
+.hero-decoration { flex: 1; display: flex; justify-content: center; align-items: center; }
+.circle {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #c4d9b8, #eaf2e4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(49, 91, 59, 0.12);
+}
+.circle span { font-size: 90px; }
+.circle p { font-weight: bold; margin-top: 10px; }
+
+/* ========================= BUTTONS ========================= */
+button {
+    margin-top: 25px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    background-color: #315b3b;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #7A9B63;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(49, 91, 59, 0.2);
+}
+
+/* ========================= ABOUT US ========================= */
+.about { padding: 70px 10%; text-align: center; }
+.about h2 {
+    font-size: 36px;
+    color: #244A32;
+    margin: 15px 0 20px;
+    font-weight: 800;
+}
+.about-intro { max-width: 750px; margin: 0 auto 40px; line-height: 1.8; color: #647064; }
+.about-details { display: flex; justify-content: center; gap: 25px; margin-top: 35px; }
+.about-card {
+    flex: 1;
+    max-width: 350px;
+    padding: 35px 30px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 10px 30px rgba(38, 59, 43, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(38, 59, 43, 0.12);
+}
+.about-card h3 { color: #315b3b; margin-bottom: 15px; }
+.about-card p { line-height: 1.7; color: #647064; }
+
+/* ========================= HOW IT WORKS ========================= */
+.how-it-works { padding: 80px 10%; text-align: center; background-color: #eaf2e4; }
+.how-it-works h2,
+.benefits h2,
+.products h2,
+.contact h2 {
+    font-size: 36px;
+    color: #244A32;
+    font-weight: 800;
+    margin: 15px 0 20px;
+}
+.process-intro { max-width: 650px; margin: 0 auto 40px; line-height: 1.7; color: #647064; }
+.process-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+.process-card {
+    flex: 1 1 220px;
+    max-width: 260px;
+    padding: 35px 25px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 10px 30px rgba(38, 59, 43, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(38, 59, 43, 0.12);
+}
+.process-card h3 { color: #315b3b; margin-bottom: 15px; }
+.process-card p { color: #647064; line-height: 1.7; }
+
+/* ========================= BENEFITS ========================= */
+.benefits { padding: 80px 10%; text-align: center; background-color: #f7f8f2; }
+.benefits h2 { font-size: 36px; margin: 15px 0; }
+.benefits-intro { max-width: 650px; margin: 0 auto 40px; line-height: 1.7; color: #647064; }
+.benefits-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+.benefit-card {
+    flex: 1 1 220px;
+    max-width: 260px;
+    padding: 35px 25px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 10px 30px rgba(38, 59, 43, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(38, 59, 43, 0.12);
+}
+.benefit-card h3 { color: #315b3b; margin-bottom: 15px; }
+.benefit-card p { color: #647064; line-height: 1.7; }
+
+/* ========================= PRODUCTS ========================= */
+.products { padding: 80px 10%; text-align: center; }
+.products h2 { font-size: 36px; margin: 15px 0; }
+.products > p { line-height: 1.7; }
+.product-card {
+    max-width: 350px;
+    margin: 40px auto 0;
+    padding: 30px;
+    background-color: white;
+    border-radius: 22px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 12px 35px rgba(38, 59, 43, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(38, 59, 43, 0.13);
+}
+.product-image {
+    height: 190px;
+    background: linear-gradient(145deg, #eaf2e4, #dcebd5);
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.product-image span {
+    font-size: 85px;
+    filter: drop-shadow(0 8px 8px rgba(38, 59, 43, 0.15));
+}
+.product-image span { font-size: 75px; }
+.product-card h3 { margin: 20px 0 10px; }
+.product-card p { font-size: 14px; line-height: 1.7; color: #647064; }
+.product-price {
+    color: #315b3b !important;
+    font-size: 24px !important;
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+/* ========================= SHOPPING CART ========================= */
+.cart-section { padding: 70px 10%; text-align: center; background-color: #eaf2e4; }
+.cart-section h2 { font-size: 32px; margin-bottom: 25px; }
+.cart-item {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #e4ecdf;
+    box-shadow: 0 10px 30px rgba(38, 59, 43, 0.06);
+}
+.cart-item h3, .cart-item p { margin: 12px 0; }
+.checkout-link { display: inline-block; margin-top: 20px; padding: 14px 25px; background-color: #315b3b; color: white; text-decoration: none; border-radius: 6px; }
+.checkout-link:hover { background-color: #49784f; }
+
+/* ========================= CHECKOUT ========================= */
+.checkout-section { padding: 80px 10%; background-color: #eaf2e4; text-align: center; }
+.checkout-section h2 { font-size: 36px; margin-bottom: 15px; }
+.checkout-section p { margin-bottom: 30px; }
+#checkout-form {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+#checkout-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+#checkout-form input,
+#checkout-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8e3d2;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    background-color: white;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#checkout-form input:focus,
+#checkout-form textarea:focus {
+    border-color: #7A9B63;
+    box-shadow: 0 0 0 3px rgba(122, 155, 99, 0.15);
+}
+
+#checkout-form textarea {
+    height: 100px;
+}
+
+/* ========================= ORDER CONFIRMATION ========================= */
+.confirmation-section { padding: 60px 10%; text-align: center; background-color: #dcebd5; margin: 40px 10%; border-radius: 15px; }
+.confirmation-section h2 { color: #315b3b; font-size: 32px; margin-bottom: 20px; }
+.confirmation-section p { margin: 12px 0; font-size: 16px; }
+
+/* ========================= ORDER HISTORY ========================= */
+.history-section { padding: 70px 10%; text-align: center; background-color: #f7f8f2; }
+.history-section h2 { font-size: 32px; margin-bottom: 20px; }
+#order-list { max-width: 500px; margin: 30px auto; padding: 25px; background-color: white; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); text-align: left; white-space: pre-line; line-height: 1.8; }
+
+/* ========================= CONTACT US ========================= */
+.contact { padding: 80px 10%; text-align: center; background-color: #eaf2e4; }
+.contact h2 { font-size: 36px; margin: 15px 0; }
+.contact-intro { margin: 0 auto 40px; line-height: 1.7; color: #647064; }
+.contact-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; }
+.contact-card { flex: 1 1 220px; max-width: 280px; padding: 30px 20px; background-color: white; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.08); }
+.contact-card h3 { color: #315b3b; margin-bottom: 15px; }
+.contact-card p { color: #647064; line-height: 1.7; }
+
+/* ========================= FOOTER ========================= */
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    background-color: #203b2a;
+    color: #eaf2e4;
+}
+
+footer p {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    opacity: 0.85;
+}
+
+  
+
+/* ========================= MOBILE RESPONSIVE DESIGN ========================= */
+@media (max-width: 768px) {
+  header { flex-direction: column; gap: 20px; padding: 20px 5%; }
+  nav { justify-content: center; gap: 15px; }
+  nav a { margin-left: 0; font-size: 14px; }
+  .hero { flex-direction: column; text-align: center; padding: 50px 7%; }
+  .hero h1 { font-size: 36px; }
+  .circle { width: 220px; height: 220px; }
+  .circle span { font-size: 65px; }
+  .about-details { flex-direction: column; align-items: center; }
+  .about-card { width: 100%; }
+  .process-container, .benefits-container, .contact-container { flex-direction: column; align-items: center; }
+  .process-card, .benefit-card, .contact-card { width: 100%; max-width: 100%; }
+  .confirmation-section { margin: 30px 5%; }
+  .checkout-section, .history-section, .contact, .benefits, .how-it-works, .cart-section { padding: 60px 7%; }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  header { flex-direction: column; gap: 20px; padding: 20px 5%; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+  nav a { margin-left: 0; font-size: 14px; }
+  .hero { flex-direction: column; text-align: center; padding: 50px 7%; }
+  .hero h1 { font-size: 36px; }
+  .circle { width: 220px; height: 220px; }
+  .circle span { font-size: 65px; }
+  .about-details { flex-direction: column; align-items: center; }
+  .about-card { width: 100%; }
+  .process-container, .benefits-container, .contact-container { flex-direction: column; align-items: center; }
+  .process-card, .benefit-card, .contact-card { width: 100%; max-width: 100%; }
+  .checkout-section, .history-section, .contact, .benefits, .how-it-works { padding: 60px 7%; }
+}
+.logo-image {
+    height: 110px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+.footer-logo {
+    height: 65px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+/* =========================
+   OWNER DASHBOARD
+========================= */
+
+.owner-dashboard {
+    padding: 70px 8%;
+    background-color: #eef4e9;
+    text-align: center;
+}
+
+.owner-dashboard h2 {
+    font-size: 36px;
+    color: #244A32;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.owner-dashboard > p {
+    color: #64834f;
+    margin-bottom: 35px;
+}
+
+.dashboard-stats {
+    display: grid;
+
+
+.owner-order-card select {
+    margin-top: 18px;
+    padding: 10px 15px;
+    border: 1px solid #cbdcc2;
+    border-radius: 10px;
+    background-color: white;
+    color: #244A32;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+}
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.dashboard-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #e0e9da;
+    box-shadow: 0 8px 20px rgba(49, 91, 59, 0.08);
+}
+
+.dashboard-card h3 {
+    color: #64834f;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.dashboard-card p {
+    color: #244A32;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+#owner-order-list {
+    background-color: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-top: 20px;
+    border: 1px solid #e0e9da;
+}
+.owner-order-card {
+    background-color: #f9fbf7;
+    border: 1px solid #dce8d5;
+    border-radius: 16px;
+    padding: 25px;
+    margin: 20px 0;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(49, 91, 59, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.owner-order-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(49, 91, 59, 0.12);
+}
+
+.owner-order-card h3 {
+    color: #244A32;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.owner-order-card p {
+    color: #526653;
+    font-size: 14px;
+    line-height: 2;
+    white-space: pre-line;
+    margin-bottom: 15px;
+}
+
+.owner-order-card select {
+    margin-top: 18px;
+    padding: 10px 15px;
+    border: 1px solid #cbdcc2;
+    border-radius: 10px;
+    background-color: white;
+    color: #244A32;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+}
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin: 35px 0;
+}
+@media (max-width: 768px) {
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
